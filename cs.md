@@ -12,6 +12,8 @@ Some highlights:
 
 [Protokt](https://github.com/open-toast/protokt): A [Protocol Buffer](https://developers.google.com/protocol-buffers) compiler and runtime for Kotlin.
 
+[Sweet Spot](https://github.com/andrewparmet/sweet-spot): A mobile-friendly app for submitting court tennis scores, with an administrator review queue for recording results in RTO.
+
 [Buf Gradle Plugin](https://github.com/andrewparmet/buf-gradle-plugin): A Gradle plugin for the [Buf](https://buf.build/) Protocol Buffers tool.
 
 [Squash lambdas](https://github.com/andrewparmet/squash-lambdas): Automated management for squash reservations made through the Club Locker platform.
