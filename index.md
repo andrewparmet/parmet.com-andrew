@@ -9,7 +9,7 @@ home: true
 
 [Physics]({{ '/phys/' | relative_url }})
 
-[Computer Science]({{ '/cs/' | relative_url }})
+[Software]({{ '/software/' | relative_url }})
 
 [Ultimate]({{ '/ult/' | relative_url }})
 

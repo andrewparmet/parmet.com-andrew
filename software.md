@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Computer Science
-permalink: /cs/
+title: Software
+permalink: /software/
 ---
 
 ## GitHub
@@ -9,6 +9,8 @@ permalink: /cs/
 [My GitHub account.](https://github.com/andrewparmet)
 
 Some highlights:
+
+[Entangler](https://github.com/open-toast/entangler): Gives AI coding agents immediate feedback on static-analysis failures introduced by their edits.
 
 [Protokt](https://github.com/open-toast/protokt): A [Protocol Buffer](https://developers.google.com/protocol-buffers) compiler and runtime for Kotlin.
 
